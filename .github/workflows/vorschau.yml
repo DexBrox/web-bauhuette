@@ -67,7 +67,7 @@ jobs:
 
       - name: pnpm einrichten
         if: env.AKTION == 'einsetzen'
-        uses: pnpm/action-setup@v4
+        uses: pnpm/action-setup@v6
 
       - name: Node einrichten
         uses: actions/setup-node@v5
